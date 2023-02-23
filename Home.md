@@ -11,6 +11,6 @@ SI POR algún motivo se encontrará algún error o quisiera colaborar incluyendo
 <br>
 
 Estás provienen incluidas dentro de la carpeta `/libs`, cubren las principales **`"bibliotecas"` de Lua** que serían:
-* math
-* table
-* string
+* [math](https://github.com/Corotyest/lua-extensions-es/wiki/math)
+* [table](https://github.com/Corotyest/lua-extensions-es/wiki/table)
+* [string](https://github.com/Corotyest/lua-extensions-es/wiki/string)
