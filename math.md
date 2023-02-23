@@ -9,17 +9,17 @@ Lista de funciones:
 
 ## `math.clamp(n, mn, mx)`
 
-### Argumentos
+### Argumentos:
 
 #### `n`: un número cualesquiera.
 #### `mn`: un número cualesquiera.
 #### `mx`: un número cualesquiera.
 
-### Descripción.
+### Descripción
 
 Basado en el primer argumento `n` (un número) y a partir del segundo argumento `mn` (un número) que representa el mínimo; se interpreta el tercer argumento `mx` (un número) como el máximo.
 
-## Ejemplificación
+### Ejemplificación
 
 Haré un ejemplo sobre la descripción anterior:
 
