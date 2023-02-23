@@ -11,15 +11,29 @@ Lista de funciones:
 
 ### Argumentos:
 
+<details><summary>Detalles</summary>
+
 #### `n`: un número cualesquiera.
 #### `mn`: un número cualesquiera.
 #### `mx`: un número cualesquiera.
 
+</details>
+
+---
+
 ### Descripción
+
+<details><summary>Detalles</summary>
 
 Basado en el primer argumento `n` (un número) y a partir del segundo argumento `mn` (un número) que representa el mínimo; se interpreta el tercer argumento `mx` (un número) como el máximo.
 
+</details>
+
+---
+
 ### Ejemplificación
+
+<details><summary>Detalles</summary>
 
 Haré un ejemplo sobre la descripción anterior:
 
@@ -35,3 +49,5 @@ print(math.clamp(200, 0, 200)) --→ 200
     * El primero argumento `n` es igual a *(100)*, pero, declaramos que el máximo osea `mx` es *(50)*. Por lo que **el resultado es 50**.
 3. Pasamos `n` como *(200)*, a `mn` en *(0)* y `mx` como *(200)*.
     * Ya que el máximo lo declaramos a *(200)* y el primer argumento `n` es *(200)* **el resultado será 200* ya que no sobrepasa el `mx`.
+
+</details>
