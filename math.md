@@ -19,7 +19,7 @@ Lista de funciones:
 
 Basado en el primer argumento `n` (un número) y a partir del segundo argumento `mn` (un número) que representa el mínimo; se interpreta el tercer argumento `mx` (un número) como el máximo.
 
-### Ejemplificación
+## Ejemplificación
 
 Haré un ejemplo sobre la descripción anterior:
 
