@@ -13,11 +13,17 @@ Lista de funciones:
 
 ---
 
-## `string.compare(string, pattern, [, init [, level)`
+## `string.compare(self, pattern [, init [, level)`
 
 ### Argumentos:
 
 <details><summary>Detalles</summary>
+
+#### `self`: un string cualesquiera.
+#### `pattern`: un valor de tipo: `table`, `number` o `string`.
+#### `init`?: un número cualesquiera.
+#### `level`?: un valor de tipo: `number` o `string`.
+
 </details>
 
 ---
@@ -25,6 +31,16 @@ Lista de funciones:
 ### Descripción
 
 <details><summary>Detalles</summary>
+
+Compara el primer argumento `self` que es un *string*, con el segundo argumento `pattern` debe ser de tipo `table`, `number` o `string`. <br>
+Sí se dió el argumento tercero `init` éste se utilizará a partir del nivel `2` y es igual a `"find"` que se define en el argumento cuarto `level`.
+
+Diferentes niveles para el argumento `level`:
+* `0`, `"equal"` o simplemente dejesé vacío:
+    * Compara *en crudo* `self` con `pattern`.
+* `1` o `"lwreq"`:
+    * Compara *en crudo* `self` con `pattern` aunque los dos en "minúsculas".
+
 </details>
 
 ---
@@ -32,17 +48,23 @@ Lista de funciones:
 ### Ejemplificación
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 
 ---
 
 
-## `string.extract(string, extract, [, sign [, trim)`
+## `string.extract(self, extract [, sign [, trim)`
 
 ### Argumentos:
 
 <details><summary>Detalles</summary>
+
+#### `self`: un string cualesquiera.
+
 </details>
 
 ---
@@ -50,6 +72,9 @@ Lista de funciones:
 ### Descripción
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 ---
@@ -57,15 +82,21 @@ Lista de funciones:
 ### Ejemplificación
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 ---
 
-## `string.random(len, [, mn [, mx)`
+## `string.random(len [, mn [, mx)`
 
 ### Argumentos:
 
 <details><summary>Detalles</summary>
+
+#### `len`: un número cualesquiera.
+
 </details>
 
 ---
@@ -73,6 +104,9 @@ Lista de funciones:
 ### Descripción
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 ---
@@ -80,17 +114,22 @@ Lista de funciones:
 ### Ejemplificación
 
 <details><summary>Detalles</summary>
+
+
 </details>
 
 
 ---
 
 
-## `string.split(string, [, can, ...)`
+## `string.split(self [, can, ...)`
 
 ### Argumentos:
 
 <details><summary>Detalles</summary>
+
+#### `self`: un string cualesquiera.
+
 </details>
 
 ---
@@ -98,6 +137,9 @@ Lista de funciones:
 ### Descripción
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 ---
@@ -105,17 +147,23 @@ Lista de funciones:
 ### Ejemplificación
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 
 ---
 
 
-## `string.trim(string)`
+## `string.trim(self)`
 
 ### Argumentos:
 
 <details><summary>Detalles</summary>
+
+#### `self`: un string cualesquiera.
+
 </details>
 
 ---
@@ -123,6 +171,9 @@ Lista de funciones:
 ### Descripción
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
 
 ---
@@ -130,4 +181,7 @@ Lista de funciones:
 ### Ejemplificación
 
 <details><summary>Detalles</summary>
+
+
+
 </details>
