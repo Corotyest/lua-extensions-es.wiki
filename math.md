@@ -2,7 +2,7 @@
 
 Lista de funciones:
 |    Nombre    | Descripción corta |
-| ------------ | --- |
+| :----------: | --- |
 |  [`clamp`](https://github.com/Corotyest/lua-extensions-es/wiki/math#mathclampn-mn-mx) | Aporta un número como argumento principal, un mínimo al segundo y un máximo en el tercero. |
 
 ---
