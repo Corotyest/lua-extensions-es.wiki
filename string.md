@@ -4,11 +4,11 @@ Lista de funciones:
 
 |   Nombre    | Descripción corta |
 | :---------: | ----------------- |
-| [compare]() | Compara el argumento principal que es una `string` con el segundo que es `table`, `number` o `string`.                |
-| [extract]() | Extrae del argumento principal una serie de `string` que están contenidas en el segundo, estás después de un símbolo. |
-| [random]()  | Genera una `string` nueva que es aleatoria, de cierto tamaño que se especifica en el primer argumento.                |
-| [split]()   | Desmenuza una `string` con los *variados* argumentos que se proporcionen, los remueve y regresa una `table`.          |
-| [trim]()    | Recorta los espacios que la `string` contenga. |
+| [`compare`](https://github.com/Corotyest/lua-extensions-es/wiki/string#stringcomparestring-pattern--init--level) | Compara el argumento principal que es una `string` con el segundo que es `table`, `number` o `string`.                |
+| [`extract`](https://github.com/Corotyest/lua-extensions-es/wiki/string#stringextractstring-extract--sign--trim) | Extrae del argumento principal una serie de `string`'s, estás después de un símbolo característico.                   |
+| [`random`](https://github.com/Corotyest/lua-extensions-es/wiki/string#stringrandomlen--mn--mx)  | Genera una `string` nueva que es aleatoria, de cierto tamaño que se especifica en el primer argumento.                |
+| [`split`](https://github.com/Corotyest/lua-extensions-es/wiki/string#stringsplitstring--can-)   | Desmenuza una `string` con los *variados* argumentos que se proporcionen, los remueve y regresa una `table`.          |
+| [`trim`](https://github.com/Corotyest/lua-extensions-es/wiki/string#stringtrimstring)    | Recorta los espacios que la `string` contenga. |
 
 
 ---
